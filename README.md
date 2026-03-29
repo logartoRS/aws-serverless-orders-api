@@ -24,7 +24,7 @@ Este proyecto expone una API REST para gestionar órdenes usando servicios admin
 
 ## 2. Arquitectura
 
-![Arquitectura](docs/architecture.png)
+![Arquitectura](docs/architecture.drawio)
 
 ### Flujo principal
 
