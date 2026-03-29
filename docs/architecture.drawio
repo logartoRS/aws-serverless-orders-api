@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram id="orders-api" name="Orders API Architecture">
+    <mxGraphModel dx="1797" dy="994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-1" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.management_console;fillColor=#D2D3D3;gradientColor=none;" value="Client" vertex="1">
+          <mxGeometry height="63" width="63" x="276" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-2" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;" value="&lt;div&gt;API Gateway&lt;/div&gt;&lt;div&gt;HTTP API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="506" y="408.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-3" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="OrdersApiLambda" vertex="1">
+          <mxGeometry height="78" width="78" x="756" y="408.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-4" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;" value="CloudWatch Logs" vertex="1">
+          <mxGeometry height="78" width="78" x="1006" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-5" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.lambda_function;fillColor=#F58534;gradientColor=none;" value="&lt;div&gt;OrderRepository&lt;/div&gt;&lt;div&gt;Acceso a datos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="69" x="1006" y="411.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-6" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-3" style="endArrow=block;html=1;strokeWidth=2;dashed=1;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;rounded=0;curved=0;" target="CDnXLjpDziNW4yut4Xg9-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="796" y="655" />
+            </Array>
+            <mxPoint x="976" y="576" as="sourcePoint" />
+            <mxPoint x="1163" y="711" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-7" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.lambda_function;fillColor=#F58534;gradientColor=none;" value="&lt;div&gt;OrderService&lt;/div&gt;&lt;div&gt;Validaciones y reglas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="69" x="1006" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-8" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="CDnXLjpDziNW4yut4Xg9-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795" y="242" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-9" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="CDnXLjpDziNW4yut4Xg9-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-10" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;" value="&lt;div&gt;DynamoDB&lt;/div&gt;&lt;div&gt;OrdersTable&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="1246" y="408.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-11" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="CDnXLjpDziNW4yut4Xg9-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-12" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="CDnXLjpDziNW4yut4Xg9-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDnXLjpDziNW4yut4Xg9-13" edge="1" parent="1" source="CDnXLjpDziNW4yut4Xg9-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="CDnXLjpDziNW4yut4Xg9-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
